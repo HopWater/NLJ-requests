@@ -1,0 +1,15 @@
+# The request form of the "Super Famicom" category (its slug, super-famicom, names this file). The title comes from
+# the dropdown on https://neverleftjapan.com/request/.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **One game a request.** Search this category first: if the game is there, vote for it with its ▲ arrow
+        instead. No game files and no links to them.
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything to add? (optional)
+      description: Why this game, or what you know about it.
+    validations:
+      required: false

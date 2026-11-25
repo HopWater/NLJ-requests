@@ -1,0 +1,21 @@
+# The request form of the "Other consoles" category (its slug, other-consoles, names this file): a game on a console
+# with no category of its own yet.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **One game a request**, with its name as the title. Search first: if the game is there, vote for it with its
+        ▲ arrow instead. No game files and no links to them.
+  - type: input
+    id: console
+    attributes:
+      label: Its console
+      description: For example Famicom, PC Engine or Game Boy.
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: Anything to add? (optional)
+    validations:
+      required: false
